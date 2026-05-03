@@ -1,0 +1,23 @@
+# Build outputs
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+packages/
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+
+# Claude Code local settings (contains local paths / personal config)
+.claude/
+
+# Screenshots / temp images placed during development
+*.png
+*.jpg
